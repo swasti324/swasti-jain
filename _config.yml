@@ -3,7 +3,8 @@ title: Portfolio Template
 email: your-email@domain.com
 description:
   "Portfolio template for students in the MSR program at Northwestern University"
-url: "http://localhost:4000"
+# url: "http://localhost:4000"
+url: "https://swasti324.github.io"
 baseurl: /swasti-jain
 
 # File structure settings
