@@ -1,42 +1,40 @@
 ---
 layout: project
-title: Project 4
-date: September 25, 2014
-image: http://unsplash.it/400?random
+title: Hydrofleet
+date: May 21, 2026
+image: public/images/Hydrofleet/hf-0.jpg
 # permalink: ".html"
 ---
 
-## Overview
+## Approximately 40% to 50% of water used in agricultural irrigation is wasted
 
-Lorem ipsum dolor sit amet, tota primis copiosae id quo. Melius eligendi
-elaboraret pri et, eam menandri platonem te. Tollit iudicabit gloriatur per ad.
-Ad diceret recteque eum, eu commodo petentium qui. No aliquid delectus eam,
-dicta eripuit convenire te nec. Vix no veritus dignissim. Erat ferri veniam ut
-eos, pro ex eius error intellegat, his te graecis oporteat honestatis.
+Farmers primarily test soil moisture by hand - leading to inaccuracies and
+strain for large scale farms.
 
-### Topic 1
+In the joint Research Project between MIT and Olin, we introduce HydroFleet, a multi-drone system that enables data-driven precision
+irrigation by generating high-resolution soil moisture mapping data, helping
+farms increase yields while reducing water and energy costs.
+<img src="{{ site.baseurl }}/public/images/Hydrofleet/hf-0.jpg" alt="Describe photo 1" style="max-width: 100%; height: auto;">
 
-His nemore audiam consequat ad, no augue choro assueverit mei. Zril offendit
-tincidunt ne quo. At commodo integre alienum sea, cu vocent fuisset suscipit
-nam. Eum ex tation omnesque adversarium, mutat autem putant te nam. Id vix
-facilis complectitur, vis vitae vivendo euripidis ea, fugit eirmod an vix.
+<img src="{{ site.baseurl }}/public/images/Hydrofleet/hf-1.jpg" alt="Describe photo 1" style="max-width: 100%; height: auto;">
 
-### Topic 2
+## Multi-Agent Path Simulation
+Simulated multi-agent paths in Python using polygon decomposition and sweep-line algorithms to complete field coverage within constraints like flight duration and avoiding path collisions between agents Evaluated coverage optimality, path length minimization, and
+scalability across varying field geometries and agent counts
 
-Ad case nemore equidem mea. Duo te iuvaret appetere appellantur, sint scaevola
-usu cu. Eum ne aeque ridens prompta. At legendos vulputate eos, pro illum
-iuvaret cu, ludus vituperata usu no.
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0;">
+  <img src="{{ site.baseurl }}/public/images/Hydrofleet/hf-3.jpg" alt="Describe photo 3" style="flex: 1 1 200px; min-width: 0; height: auto; object-fit: contain;">
+  <img src="{{ site.baseurl }}/public/images/Hydrofleet/hf-4.jpg" alt="Describe photo 4" style="flex: 1 1 200px; min-width: 0; height: auto; object-fit: contain;">
+</div>
 
-### Topic 3
+## Awarded First Prize in Farm Robotics Challenge
+Olin College's HydroFleet awarded the $5000 Excellence in Drone Application
+Award by the Farm Robotics Challenge
 
-Mel magna discere in. Mea ea dicit homero perfecto. Eam nulla facete scribentur
-in. Vide volutpat laboramus est cu, usu cu impetus dignissim. Ex pro decore
-impetus. Ius nihil iisque deterruisset an, ex sanctus verterem his. Doming
-prompta insolens est ut.
-
-### Topic 4
-
-Quod etiam pri ea, habemus electram ea eos, propriae insolens ea qui. Pro no
-mollis vituperatoribus. Augue quando delicatissimi ex per, vel ea vidisse
-dolorem eleifend. Has te aliquid senserit, reque soleat sed ea. At bonorum
-facilisis disputando est, error tantas appetere nec te. Mel in nobis animal.
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 20px 0;">
+  <img src="{{ site.baseurl }}/public/images/Hydrofleet/hf-2.jpg" alt="Describe photo 2"
+       style="flex: 1 1 300px; min-width: 0; height: auto;">
+  <iframe src="https://www.youtube.com/embed/WrDGcwv7XSw" title="HydroFleet video"
+          style="flex: 1 1 300px; min-width: 0; aspect-ratio: 16 / 9; border: 0;"
+          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
