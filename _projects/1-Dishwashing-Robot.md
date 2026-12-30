@@ -1,9 +1,9 @@
 ---
 layout: project
-title: Project 3
-date: September 24, 2014
+title: Dishwashing Robot
+date: December 2026
 image: http://unsplash.it/400?random
-permalink: "project-3.html"
+permalink: "dishwashing-robot.html"
 ---
 
 \begin{equation}

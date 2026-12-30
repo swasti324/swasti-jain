@@ -5,16 +5,36 @@ url: index.html
 image: http://unsplash.it/400?random
 ---
 
-## Overview
-Lorem ipsum dolor sit amet, purto tota in vel, exerci discere apeirian has in. Nec noster iracundia eu, utroque facilis ad has. Alii argumentum no his, omnis iusto scripta vim in, ipsum ridens mel at. Has homero phaedrum no, ea autem affert facilis usu, has possim meliore perpetua id. Errem iisque mea ex, option ocurreret no est. Sea facer ullamcorper ne, cu dictas discere repudiandae sea.
+## My Story
 
-His nemore audiam consequat ad, no augue choro assueverit mei. Zril offendit tincidunt ne quo. At commodo integre alienum sea, cu vocent fuisset suscipit nam. Eum ex tation omnesque adversarium, mutat autem putant te nam. Id vix facilis complectitur, vis vitae vivendo euripidis ea, fugit eirmod an vix.
+I grew up in the Bay Area, California, where I developed my interdisciplinary
+thinking through my interests in dance, music, history, literature, physics, and
+FIRST Robotics. I pursued my undergraduate education at Olin College of
+Engineering in Massachusetts, drawn by its emphasis on project-based learning
+and collaborative problem solving.
 
-Ad case nemore equidem mea. Duo te iuvaret appetere appellantur, sint scaevola usu cu. Eum ne aeque ridens prompta. At legendos vulputate eos, pro illum iuvaret cu, ludus vituperata usu no.
+At Olin, with just 70 students in my graduating class, I have developed a strong
+foundation in teamwork, leadership, and systems-level thinking. Working in
+small, highly collaborative teams has taught me how to communicate technical
+ideas clearly and align design decisions with user needs and system constraints.
 
-Mel magna discere in. Mea ea dicit homero perfecto. Eam nulla facete scribentur in. Vide volutpat laboramus est cu, usu cu impetus dignissim. Ex pro decore impetus. Ius nihil iisque deterruisset an, ex sanctus verterem his. Doming prompta insolens est ut.
+I will continue my academic and project work with robotics and intelligent
+systems at Northwestern University when I join the Master's in Robotics cohort
+this fall. I am interested in human-centered, mission-critical applications such
+as healthcare, agriculture, and assistive technology. I am drawn to problems
+that require robustness, safety, and adaptability in uncertain environments,
+where technical performance must be balanced with usability and real-world
+impact.
 
-### Research interests
-* Interest 1
-* Interest 2
-* Interest 3
+### Read My Resume
+
+blah blah insert link
+
+### I'm currently reading...
+
+- "Atomic Habits" by James Clear
+- "Abundance" by Ezra Klein and Derek Thompson
+- "The New Breed" by Kate Darling, Research Lead of the Robotics and AI
+  Institute (RAI) in Boston, Massachusetts
+
+Chat with me about the role of robotics and AI in our future!

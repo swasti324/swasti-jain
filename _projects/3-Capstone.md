@@ -1,12 +1,15 @@
 ---
 layout: project
-title: Project 2
+title: New Balance Automated Push Tester
 date: September 23, 2014
 image: http://unsplash.it/400/800?random
+permalink: "capstone.html"
 ---
 
 ## Overview
-Lorem ipsum dolor sit amet, tota primis copiosae id quo. Melius eligendi elaboraret pri et, eam menandri platonem te. Tollit iudicabit gloriatur per ad. Ad diceret recteque eum, eu commodo petentium qui. No aliquid delectus eam, dicta eripuit convenire te nec. Vix no veritus dignissim. Erat ferri veniam ut eos, pro ex eius error intellegat, his te graecis oporteat honestatis.
+New Balance associates perform a 7-point quality push test to check whether the glue between the sole and upper part of the shoe has adhered correctly. This test is done by hand and is fairly subjective - "push until you see the whites of your thumbs."
+
+In SCOPE, my team alleviated not only thumb strain but eye strain caused by checking gaps with our improved push testing machine.  With the addition of camera vision, this solution can automate gap detection via a machine learning model trained directly on shoe gap data.
 
 ### Topic 1
 His nemore audiam consequat ad, no augue choro assueverit mei. Zril offendit tincidunt ne quo. At commodo integre alienum sea, cu vocent fuisset suscipit nam. Eum ex tation omnesque adversarium, mutat autem putant te nam. Id vix facilis complectitur, vis vitae vivendo euripidis ea, fugit eirmod an vix.
