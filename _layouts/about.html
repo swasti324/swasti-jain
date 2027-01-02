@@ -5,10 +5,31 @@ layout: main
 	<h1 class="page-header">About</h1>
 	<section id="about-content">
 
-		<img id="portrait" src="{{ page.image }}">
+		<div class="carousel">
+			<div class="carousel-track">
+				{% for i in (0..4) %}
+				<img src="{{ site.baseurl }}/public/images/About%20Me/abme-{{ i }}.jpg" alt="About me photo {{ i | plus: 1 }}">
+				{% endfor %}
+			</div>
+			<button type="button" class="prev" aria-label="Previous photo">&#10094;</button>
+			<button type="button" class="next" aria-label="Next photo">&#10095;</button>
+		</div>
 
 		{{ content }}
 
 	</section>
-
 </main>
+
+<script>
+(function () {
+	var track = document.querySelector('.carousel-track');
+	function move(step) {
+		var count = track.children.length;
+		var current = Math.round(track.scrollLeft / track.clientWidth);
+		var target = (current + step + count) % count;
+		track.scrollTo({ left: target * track.clientWidth, behavior: 'smooth' });
+	}
+	document.querySelector('.carousel .prev').onclick = function () { move(-1); };
+	document.querySelector('.carousel .next').onclick = function () { move(1); };
+})();
+</script>

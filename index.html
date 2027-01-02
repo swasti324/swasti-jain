@@ -4,8 +4,13 @@ title: Portfolio
 ---
 
 <main id="portfolio">
-	<h1 class="page-header">Portfolio</h1>
-	
+	<section class="recent-news">
+		<h2>Recent News</h2>
+		<iframe src="https://www.youtube.com/embed/t1uzAXXkRSk" title="Recent news video" allowfullscreen></iframe>
+	</section>
+
+	<h1 class="page-header">Projects</h1>
+
 	<section>
 		<div id="portfolio-gallery">
 			{% assign sorted_pages = site.projects | sort:"path" %}
@@ -16,7 +21,7 @@ title: Portfolio
 					<a href="{{ site.baseurl }}{{ project.url }}">
 						<span class="link-spanner"></span>
 						<div class="image-container">
-							<div class="image-vertical-align-box" >
+							<div class="image-vertical-align-box">
 								<img class="inner" src="{{ project.image }}">
 							</div>
 						</div>

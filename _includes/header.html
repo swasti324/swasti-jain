@@ -1,10 +1,20 @@
 <header>
-    <nav>
-    	<a href="{{ site.baseurl }}/"><h1>Swasti Jain</h1></a>
-    	<ul>
-    		<li><a href="{{ site.baseurl }}/">Home</a></li>
-    		<li><a href="{{ site.baseurl }}/about/">About</a></li>
-    		<li><a href="{{ site.baseurl }}/contact/">Contact</a></li>
-    	</ul>
-    </nav>
-</header>
+	<nav>
+		<a href="{{ site.baseurl }}/" class="brand">
+			<img src="{{ site.baseurl }}/public/images/Gen/swasti-logo.png" alt="">
+			<h1>Swasti Jain</h1>
+		  </a>	  <ul>
+		<li class="has-dropdown">
+		  <a href="{{ site.baseurl }}/">Home ▾</a>
+		  <ul class="dropdown">
+			{% assign menu_projects = site.projects | sort: "path" %}
+			{% for project in menu_projects %}
+			  <li><a href="{{ site.baseurl }}{{ project.url }}">{{ project.title }}</a></li>
+			{% endfor %}
+		  </ul>
+		</li>
+		<li><a href="{{ site.baseurl }}/about/">About</a></li>
+		<li><a href="{{ site.baseurl }}/contact/">Contact</a></li>
+	  </ul>
+	</nav>
+  </header>

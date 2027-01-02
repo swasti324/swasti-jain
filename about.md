@@ -2,7 +2,6 @@
 layout: about
 path: /about
 url: index.html
-image: http://unsplash.it/400?random
 ---
 
 ## My Story
@@ -28,8 +27,15 @@ impact.
 
 ### Read My Resume
 
-blah blah insert link
+<iframe src="{{ site.baseurl }}/public/documents/resume.pdf" title="My resume"
+        style="width: 100%; height: 800px; border: 1px solid #ecd9cc; border-radius: 14px; clear: both;"></iframe>
 
+<p>
+  <a href="{{ site.baseurl }}/public/documents/resume.pdf" download="Swasti-Jain-Resume.pdf"
+     style="display: inline-block; padding: 10px 20px; background: #b93a38; color: #fff; border-radius: 10px; text-decoration: none;">Download Resume</a>
+  &nbsp;
+  <a href="{{ site.baseurl }}/public/documents/resume.pdf" target="_blank" rel="noopener">Open in new tab</a>
+</p>
 ### I'm currently reading...
 
 - "Atomic Habits" by James Clear
